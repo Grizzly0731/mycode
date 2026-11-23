@@ -1,0 +1,9 @@
+# 第 11 周实践一 · 逻辑回归实践 —— 依赖清单
+# 安装：pip install -r requirements.txt
+# 国内加速：pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+numpy>=2.4
+pandas>=3.0
+scikit-learn>=1.9
+matplotlib>=3.11
+pytest>=9.0
