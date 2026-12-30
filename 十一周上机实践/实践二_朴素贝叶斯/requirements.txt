@@ -1,0 +1,8 @@
+# 第 11 周实践二 · 朴素贝叶斯实践 —— 依赖清单
+# 安装：pip install -r requirements.txt
+
+numpy>=2.4
+pandas>=3.0
+scikit-learn>=1.9
+matplotlib>=3.11
+pytest>=9.0
